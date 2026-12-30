@@ -1,0 +1,14 @@
+# Runtime data (created next to the scripts)
+settings.json
+state.json
+logs/
+data/
+*.log
+*.bak
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
