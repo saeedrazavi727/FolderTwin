@@ -126,8 +126,8 @@ Do not rename the files. If you move the whole folder, press **Create / update t
 **Cleanup tab** (two sections: destination and source)
 
 - Enabled, root path, keep-days.
-- Dated folders (`yyyyMMdd`, or the chosen format) older than N days are deleted; excluded folder names (e.g. `Archive`) are kept.
-- Files inside a subfolder (e.g. `Archive`) are removed by last-write time; excluded file names are kept.
+- **Folders:** dated folders (`yyyyMMdd`, or the chosen format) older than N days are deleted together with everything inside them (all files and subfolders); excluded folder names (e.g. `Archive`) are kept.
+- **Files:** files inside a subfolder (e.g. `Archive`) are removed by last-write time; the folder itself stays and excluded file names are kept.
 - Dated folder format: `yyyyMMdd`, `yyyy-MM-dd`, `yyyy_MM_dd`.
 - "Keep N days" means anything dated before *today minus N days* is removed.
 
